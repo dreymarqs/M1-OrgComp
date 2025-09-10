@@ -1,0 +1,38 @@
+#include <iostream>
+#include <fstream>
+using namespace std;
+
+void trocar(char vetor[32], char invertido[32]){
+    for(int i = 0; i < 32; i++){
+        invertido[i] = vetor[31 - i];
+    }
+}
+
+void opcode(vetor[32], opcode[7]){
+    for(int i = 0; i < 7; i++){
+        opcode[i] = vetor[i];
+    }
+}
+
+int main()
+{
+    ifstream meuArquivo;
+    meuArquivo.open("testeee.txt");
+    char vetor[32];
+    char invertido[32];
+    int i = 0;
+    while(i < 32){
+        vetor[i] = meuArquivo.get();
+        i++;
+    }
+    for(int i = 0; i < 32; i++) cout << vetor[i];
+    cout << endl;
+    trocar(vetor, invertido);
+    for(int i = 0; i < 32; i++) cout << invertido[i];
+    char opcode[7];
+    
+    opcode(vetor,opcode);
+    
+    switch
+    return 0;
+}
